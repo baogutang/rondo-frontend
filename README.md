@@ -21,6 +21,65 @@
 
 <p align="center"><sub>给 Claude Code、Codex 这类助手用。图里的“有伞”只是示意，数字是编的。</sub></p>
 
+## 做出来的样子
+
+五个都是编的题目，用它从零做的。没用现成的图片和三维模型，画面全是代码画的。下载仓库，打开 `demos` 文件夹，双击就能玩。
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="pictures/made-jelly-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/made-jelly-still.webp">
+  <source media="(max-width: 600px)" type="image/avif" srcset="pictures/made-jelly-phone.avif">
+  <source type="image/avif" srcset="pictures/made-jelly.avif">
+  <img alt="一只橙黄色的水母在深蓝的水里游，长长的触手拖过大字“今晚九点，水母比人多。”" src="pictures/made-jelly-still.webp" width="100%">
+</picture>
+<br><b>水母馆夜场</b><br>手慢慢靠近，它跟过来；动作大了，它躲开。点一下水面，光荡开，照到谁谁亮。
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="pictures/made-disc-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/made-disc-still.webp">
+  <source media="(max-width: 600px)" type="image/avif" srcset="pictures/made-disc-phone.avif">
+  <source type="image/avif" srcset="pictures/made-disc.avif">
+  <img alt="一台深红的唱机，身后墙上靠着一排唱片封套，窗外的枝影落在墙上" src="pictures/made-disc-still.webp" width="100%">
+</picture>
+<br><b>转半圈，家里的唱片架</b><br>拎起唱臂，放到哪一圈就从哪听。唱片一换，整间屋子跟着换颜色。
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="pictures/made-cue-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/made-cue-still.webp">
+  <source media="(max-width: 600px)" type="image/avif" srcset="pictures/made-cue-phone.avif">
+  <source type="image/avif" srcset="pictures/made-cue.avif">
+  <img alt="暗下来的小剧场，几束彩色的光落在一个站着的人身上，下面是一排灯光推杆" src="pictures/made-cue-still.webp" width="100%">
+</picture>
+<br><b>候场，小剧场的灯光台</b><br>推杆推多少，台上那束光就亮多少。按一下空格，天就亮了。
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="pictures/made-keys-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/made-keys-still.webp">
+  <source media="(max-width: 600px)" type="image/avif" srcset="pictures/made-keys-phone.avif">
+  <source type="image/avif" srcset="pictures/made-keys.avif">
+  <img alt="一把咸蛋黄颜色的机械键盘躺在整张黄纸上，上面写着“随便敲，都成句。”" src="pictures/made-keys-still.webp" width="100%">
+</picture>
+<br><b>敲敲，机械键盘配色</b><br>用你自己的键盘随便敲，都成一句话。换一套键帽，颜色从你点的那颗漫开。
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="pictures/made-glaze-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/made-glaze-still.webp">
+  <source media="(max-width: 600px)" type="image/avif" srcset="pictures/made-glaze-phone.avif">
+  <source type="image/avif" srcset="pictures/made-glaze.avif">
+  <img alt="一只黑釉茶盏在暗处，盏里泛着蓝紫色的光" src="pictures/made-glaze-still.webp" width="100%">
+</picture>
+<br><b>一窑，手工茶盏</b><br>按住转一转，釉色跟着光变。换一只，看它从火里红着出来，凉下来才显颜色。
+</p>
+
 ## 五条根本
 
 <table>
@@ -102,7 +161,7 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 
 | 助手 | 放在 | 试到哪一步 |
 |---|---|---|
-| Claude Code | `~/.claude/skills/` | 试做过三个页面 |
+| Claude Code | `~/.claude/skills/` | 做过五个试做页 |
 | Codex | `~/.codex/skills/` | 能认出它，会先用它，没做过页面 |
 | Antigravity | `~/.gemini/config/skills/` | 能认出它，会先用它，没做过页面 |
 | pi | `~/.pi/agent/skills/` | 还没试 |
@@ -162,6 +221,7 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 | `references/say.md` | 内容：第一句话、选图、空状态和报错、按钮用词 |
 | `references/motion.md` | 动效与手感：该不该动、多快、手势 |
 | `references/parts.md` | 在浏览器里跑通的代码，可以直接拿来改 |
+| `references/hours.md` | 几张图共用一把时间尺：指着一格，同一时刻一起亮 |
 | `references/floor.md` | 交付前逐项过的底线 |
 | `references/taste.md` | **你的眼光**：喜欢什么、不要什么，刚装好时是空的 |
 | `references/lessons.md`、`done.md` | 还没并进正文的反馈；做过的页面长相，免得撞脸 |
@@ -177,7 +237,7 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 ## 老实话
 
 - 好不好看由你说了算，它不替你打分。
-- 只拿三个题目试做过，用的都是 Claude。
+- 上面五个页面都是 Claude 做的，做完找没参与的助手挑过毛病，改了一轮。只在一台 Mac 的 Chrome 上试过。
 - 特别照顾中文排版。不管视频、游戏、单独画标志。
 - 按 MIT 许可开源，随便用，随便改。
 
@@ -190,10 +250,10 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 
 动效和手感还读过这些开源项目的源码，只学想法，代码都是自己写的：[number-flow](https://github.com/barvian/number-flow)（数字滚动）、[dnd-kit](https://github.com/clauderic/dnd-kit)（拖着排序）、[motion](https://github.com/motiondivision/motion)、[bezier-easing](https://github.com/gre/bezier-easing)、[animate-ui](https://github.com/imskyleen/animate-ui)、[react-bits](https://github.com/DavidHDev/react-bits)、[magicui](https://github.com/magicuidesign/magicui)（换明暗）。
 
-说明页的大字用霞鹜文楷和思源宋体，只截取了用到的字，按 SIL OFL 1.1 许可使用。
+说明页的大字用霞鹜文楷和思源宋体；五个试做页用思源黑体、思源宋体和 [Geologica](https://github.com/googlefonts/geologica)。都只截取了用到的字，按 SIL OFL 1.1 许可使用，不在 MIT 许可里。
 
 </details>
 
 ## In English
 
-A front-end standard for AI coding assistants, written in Chinese and tuned for Chinese typography. It teaches an assistant to derive a look from the product itself, spend contrast in a few places, state the conclusion first, take pictures of its own work and measure them, and remember what you said about it. To install, copy `skills/rondo-frontend` into the folder your assistant reads skills from. MIT licensed.
+A front-end standard for AI coding assistants, written in Chinese and tuned for Chinese typography. It teaches an assistant to derive a look from the product itself, spend contrast in a few places, state the conclusion first, take pictures of its own work and measure them, and remember what you said about it. To install, copy `skills/rondo-frontend` into the folder your assistant reads skills from. Five sample pages, every pixel drawn in code, are in `demos`: open them in a browser. MIT licensed.
