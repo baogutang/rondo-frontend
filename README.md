@@ -33,37 +33,6 @@
 
 上面这个字能自己一笔一笔写着玩：把仓库下载下来，双击 `index.html`。
 
-## 做出来的样子
-
-三张都是用它试做的，内容是编的。
-
-**养蜂人的看板**：蜂箱一层十公斤，摞得越高就越重。深色的两箱，今天要去。
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="pictures/made-hive-phone.webp">
-  <img alt="养蜂人的看板：十二只蜂箱按重量叠起来，今天要去的两箱涂成深色" src="pictures/made-hive.webp" width="100%">
-</picture>
-</p>
-
-**流动图书车的公开页**：书按类坐在车窗里，借走的留一个空位。
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="pictures/made-site-phone.webp">
-  <img alt="流动图书车的公开页：车窗里摆着今晚能借的书" src="pictures/made-site.webp" width="100%">
-</picture>
-</p>
-
-**医院灭菌放行台**：最大的字就是结论，哪一项没过，差多少。
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="pictures/made-batch-phone.webp">
-  <img alt="医院灭菌放行台，深色：正在核对的那一批温度低了 1.4 度" src="pictures/made-batch.webp" width="100%">
-</picture>
-</p>
-
 ## 它怎么干活
 
 <p>
@@ -133,7 +102,7 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 
 | 助手 | 放在 | 试到哪一步 |
 |---|---|---|
-| Claude Code | `~/.claude/skills/` | 做过上面三张页面 |
+| Claude Code | `~/.claude/skills/` | 试做过三个页面 |
 | Codex | `~/.codex/skills/` | 能认出它，会先用它，没做过页面 |
 | Antigravity | `~/.gemini/config/skills/` | 能认出它，会先用它，没做过页面 |
 | pi | `~/.pi/agent/skills/` | 还没试 |
@@ -208,7 +177,7 @@ cp -R rondo-frontend/skills/rondo-frontend ~/.claude/skills/
 ## 老实话
 
 - 好不好看由你说了算，它不替你打分。
-- 只拿三个题目试做过，就是上面那三张，用的都是 Claude。
+- 只拿三个题目试做过，用的都是 Claude。
 - 特别照顾中文排版。不管视频、游戏、单独画标志。
 - 按 MIT 许可开源，随便用，随便改。
 
